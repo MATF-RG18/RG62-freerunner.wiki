@@ -1,15 +1,16 @@
+# Dobrodosli, reportovi su prilozeni na desnoj strani stranice, uzivajte
 
-Objekat koji ce simulirati igraca je trenutno lopta. Omoguceno je kretanje tog objekta levo-desno i dodate staze po kojima ce biti simulirano kretanje. 
+### Komande
 
-3. commit
+* **S,s** -start
+* **P,p** - pause
+* **esc** - exit
+* **A,a** - skretanje levo
+* **D,d** - skretanje desno
+* **space,j** - skok
 
-Simuliran je prilazak jednog objekta igracu, i dodati su materijali.
+### moci
 
-Plan za naredni commit je da se naprave razlicite vrste prepreka i da ih u usto vreme dolazi vise, u pseudo slucajnom redosledu. Takodje potrebno je uraditi i simulaciju rotacije igraca u slucaju kada treba da skrene levo-desno, kada ne postoji put ispred njega.
-
-Kontrole:
-A,a - levo
-D,d - desno
-P,p - pause
-S,s - start
-esc - izlaz
+* Ulazak u teleport menja poziciju igraca i daje **immune** sposobnost na 100 tikova tajmera
+* Uzimanje cekica daje mogucnost izbacivanja prepreka (kocaka) sa mape
+* za spiralu i rupu isprobajte :)
